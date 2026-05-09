@@ -6,6 +6,7 @@
 
 ## 📋 Documentation
 
+- [**Wiki**](./wiki/README.md) - Living documentation: architecture, features, tools, and contributor guidelines
 - [**Product Requirements Document (PRD)**](./docs/PRD.md) - Full product vision, roadmap, and specifications
 - [**Setup Guide**](./SETUP.md) - Complete setup instructions for development
 - [**Deployment Guide**](./DEPLOYMENT.md) - Production deployment to Vercel
